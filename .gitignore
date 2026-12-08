@@ -1,0 +1,14 @@
+# Python / Backend
+venv/
+__pycache__/
+*.py[cod]
+.env
+*.db
+*.sqlite3
+
+# Flutter / Mobile
+.dart_tool/
+build/
+.gradle/
+.idea/
+.vscode/
